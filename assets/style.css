@@ -209,22 +209,6 @@ ul.feat li::before {
   flex: 0 0 auto;
   box-shadow: 0 1px 2px rgba(0,0,0,.12);
 }
-.app-card-symbol,
-.app-head-symbol {
-  display: grid;
-  place-items: center;
-  flex: 0 0 auto;
-  color: #fff;
-  background: linear-gradient(145deg, #a85667, #744154);
-  box-shadow: 0 1px 3px rgba(0,0,0,.15);
-  font-weight: 700;
-}
-.app-card-symbol {
-  width: 68px;
-  height: 68px;
-  border-radius: 16px;
-  font-size: 30px;
-}
 .app-card .name { font-weight: 600; font-size: 17px; margin: 0 0 2px; }
 .app-card .desc { color: var(--text-muted); font-size: 14px; margin: 0; line-height: 1.5; }
 
@@ -241,12 +225,6 @@ ul.feat li::before {
   border-radius: 19px;
   box-shadow: 0 1px 3px rgba(0,0,0,.15);
   flex: 0 0 auto;
-}
-.app-head-symbol {
-  width: 84px;
-  height: 84px;
-  border-radius: 19px;
-  font-size: 38px;
 }
 .app-head h1 { font-size: clamp(24px, 5vw, 32px); margin: 0 0 4px; letter-spacing: -.02em; }
 .app-head .sub { color: var(--text-muted); margin: 0; font-size: 16px; }
