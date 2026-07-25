@@ -1,6 +1,6 @@
 # アプリ サポートサイト
 
-iPhoneアプリ5本のサポート＆プライバシーポリシーをまとめた静的サイトです。
+iPhoneアプリ6本のサポート＆プライバシーポリシーをまとめた静的サイトです。
 ビルド不要の素のHTML/CSS/JSなので、GitHub Pages にそのまま置くだけで公開できます。
 
 ## 対象アプリ
@@ -12,19 +12,21 @@ iPhoneアプリ5本のサポート＆プライバシーポリシーをまとめ�
 | できたてキッチン | `dekitate.html` |
 | Zero Scanner | `zeroscanner.html` |
 | おたより管理 | `otayori.html` |
+| ゆらぎカルテ | `yuragikarte.html` |
 | （共通）プライバシーポリシー | `privacy.html` |
 
 ## 構成
 
 ```
 SupportPage/
-├── index.html            # トップ（5アプリ一覧）
+├── index.html            # トップ（6アプリ一覧）
 ├── doremi.html           # 各アプリのサポート＋FAQ
 ├── okeiko.html
 ├── dekitate.html
 ├── zeroscanner.html
 ├── otayori.html
-├── privacy.html          # 5アプリ共通プライバシーポリシー
+├── yuragikarte.html
+├── privacy.html          # 6アプリ共通プライバシーポリシー
 ├── assets/
 │   ├── style.css         # 共通スタイル（レスポンシブ・ライト/ダーク対応）
 │   ├── i18n.js           # 日本語/英語トグル（localStorageで記憶）
@@ -73,6 +75,7 @@ python3 -m http.server 8000
 | できたてキッチン | `https://ykapp-dev.github.io/dekitate.html` | `https://ykapp-dev.github.io/privacy.html` |
 | Zero Scanner | `https://ykapp-dev.github.io/zeroscanner.html` | `https://ykapp-dev.github.io/privacy.html` |
 | おたより管理 | `https://ykapp-dev.github.io/otayori.html` | `https://ykapp-dev.github.io/privacy.html` |
+| ゆらぎカルテ | `https://ykapp-dev.github.io/yuragikarte.html` | `https://ykapp-dev.github.io/privacy.html` |
 
 > トップ（`https://ykapp-dev.github.io/`）をサポートURLにしてもOKです。その場合は利用者が一覧から選びます。
 
