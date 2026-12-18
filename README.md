@@ -1,6 +1,6 @@
 # アプリ サポートサイト
 
-iPhoneアプリ7本のサポート＆プライバシーポリシーをまとめた静的サイトです。
+iPhone・iPadアプリ8本のサポート＆プライバシーポリシーをまとめた静的サイトです。
 ビルド不要の素のHTML/CSS/JSなので、GitHub Pages にそのまま置くだけで公開できます。
 
 ## 対象アプリ
@@ -14,13 +14,14 @@ iPhoneアプリ7本のサポート＆プライバシーポリシーをまとめ�
 | おたより管理 | `otayori.html` |
 | ゆらぎカルテ | `yuragikarte.html` |
 | きっちり請求 | `chohyo.html` |
+| 伝票電子化 | `denpyo.html` |
 | （共通）プライバシーポリシー | `privacy.html` |
 
 ## 構成
 
 ```
 SupportPage/
-├── index.html            # トップ（7アプリ一覧）
+├── index.html            # トップ（8アプリ一覧）
 ├── doremi.html           # 各アプリのサポート＋FAQ
 ├── okeiko.html
 ├── dekitate.html
@@ -28,7 +29,8 @@ SupportPage/
 ├── otayori.html
 ├── yuragikarte.html
 ├── chohyo.html
-├── privacy.html          # 7アプリ共通プライバシーポリシー
+├── denpyo.html
+├── privacy.html          # 8アプリ共通プライバシーポリシー
 ├── assets/
 │   ├── style.css         # 共通スタイル（レスポンシブ・ライト/ダーク対応）
 │   ├── i18n.js           # 日本語/英語トグル（localStorageで記憶）
@@ -80,6 +82,7 @@ python3 -m http.server 8000
 | おたより管理 | `https://ykapp-dev.github.io/otayori.html` | `https://ykapp-dev.github.io/privacy.html` |
 | ゆらぎカルテ | `https://ykapp-dev.github.io/yuragikarte.html` | `https://ykapp-dev.github.io/privacy.html` |
 | きっちり請求 | `https://ykapp-dev.github.io/chohyo.html` | `https://ykapp-dev.github.io/privacy.html` |
+| 伝票電子化 | `https://ykapp-dev.github.io/denpyo` | `https://ykapp-dev.github.io/privacy` |
 
 > トップ（`https://ykapp-dev.github.io/`）をサポートURLにしてもOKです。その場合は利用者が一覧から選びます。
 

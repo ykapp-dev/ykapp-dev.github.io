@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>伝票電子化 — サポート</title>
+  <meta name="description" content="医療費の領収書・レシート・伝票を読み取り、集計してExcelやCSVに書き出す伝票電子化のサポートページ。" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/i18n.js"></script>
+</head>
+<body data-title-ja="伝票電子化 — サポート" data-title-en="Denpyo — Support">
+  <header class="site-header">
+    <div class="bar">
+      <a class="home-link" href="index.html"><span class="lang-ja">アプリ サポート</span><span class="lang-en">App Support</span></a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="ja">日本語</button>
+        <button type="button" data-lang="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <a class="back" href="index.html"><span class="lang-ja">← すべてのアプリ</span><span class="lang-en">← All apps</span></a>
+
+    <div class="app-head">
+      <img src="assets/icons/denpyo.png" alt="伝票電子化" />
+      <div>
+        <h1><span class="lang-ja">伝票電子化</span><span class="lang-en">Denpyo</span></h1>
+        <p class="sub"><span class="lang-ja">医療費の領収書・伝票を読み取り、集計</span><span class="lang-en">Scan and organize medical receipts and other documents</span></p>
+      </div>
+    </div>
+
+    <h2><span class="lang-ja">アプリについて</span><span class="lang-en">About</span></h2>
+    <p class="lang-ja">伝票電子化は、医療費の領収書やドラッグストアのレシートを読み取って年ごとに集計するiPhone・iPadアプリです。発注書や請求書などの伝票も、必要な項目をExcel（.xlsx）やCSVに書き出せます。</p>
+    <p class="lang-en">Denpyo is an iPhone and iPad app for reading medical receipts and drugstore receipts and organizing expenses by year. It also exports chosen fields from purchase orders, invoices, and other documents to Excel (.xlsx) or CSV.</p>
+
+    <h2><span class="lang-ja">使い方</span><span class="lang-en">Getting started</span></h2>
+    <ol class="feat">
+      <li><span class="lang-ja">写真やPDFを取り込むか、カメラで書類を撮影します。</span><span class="lang-en">Import a photo or PDF, or photograph a document.</span></li>
+      <li><span class="lang-ja">発行元ごとに初めて読み取るときは、必要な項目が書かれている場所を教えて様式を保存します。</span><span class="lang-en">For each new issuer, select where the required fields appear and save the template.</span></li>
+      <li><span class="lang-ja">次から同じ様式の書類を読み取り、確認画面で金額や日付などを確かめます。</span><span class="lang-en">For later documents with the same template, check the extracted amounts, dates, and other fields on the review screen.</span></li>
+      <li><span class="lang-ja">確認済みの書類を一覧の「書き出す」から出力します。</span><span class="lang-en">Use Export in the document list to export reviewed documents.</span></li>
+    </ol>
+
+    <h2><span class="lang-ja">無料枠と購入</span><span class="lang-en">Free scans and purchase</span></h2>
+    <p class="lang-ja">最初の50枚まで無料で読み取れます。同じ書類の読み直しに追加の回数はかかりません。無料枠を使い切った後は、アプリ内課金「無制限アンロック」を一度購入すると枚数の上限がなくなります。日本での価格は8,000円です。取り込み・閲覧・確認・書き出し・様式の編集は無料で続けられます。</p>
+    <p class="lang-en">The first 50 document pages are free to scan. Reading the same page again does not use another scan. After the free allowance, a one-time Unlimited Unlock purchase removes the limit. The price in Japan is ¥8,000. You can continue importing, viewing, reviewing, exporting, and editing templates for free.</p>
+
+    <h2><span class="lang-ja">よくある質問</span><span class="lang-en">FAQ</span></h2>
+    <div class="card faq">
+      <details>
+        <summary><span class="lang-ja">医療費控除の申告に使えますか？</span><span class="lang-en">Can I use the app to prepare a medical expense deduction?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">確認済みの医療費を年分ごとに国税庁の医療費集計フォームへ書き出せます。現在同梱している様式はver3.1（令和6年分・令和7年分に対応）です。申告する年分の様式と読み込み可否を確定申告書等作成コーナーでご確認ください。</p>
+          <p class="lang-en">Reviewed medical expenses can be exported by year to the National Tax Agency's medical expense spreadsheet. The bundled template is version 3.1 for tax years 2024 and 2025. Please check the template and import compatibility for the year you are filing in the NTA's online tax return preparation service.</p>
+          <p class="note"><span class="lang-ja">出典：<a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/keisubetsu/iryouhi_form_v3.1.xlsx">「医療費集計フォーム」（国税庁）</a>を加工して作成。</span><span class="lang-en">Source: adapted from the <a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/keisubetsu/iryouhi_form_v3.1.xlsx">National Tax Agency medical expense spreadsheet</a>.</span></p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="lang-ja">医療費通知と二重に計上しないためには？</span><span class="lang-en">How do I avoid counting expenses already on a medical expense notice twice?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">医療費通知やマイナポータルから読み込む医療費は、確認画面の「医療費通知に載る」にチェックを入れてください。年の集計には含まれますが、医療費集計フォームの出力からは除きます。通知の内容と照らし合わせて確認してください。</p>
+          <p class="lang-en">Mark expenses listed on your medical expense notice or imported from Mynaportal using the corresponding checkbox on the review screen. The app includes them in the annual totals and excludes them from the medical expense spreadsheet export. Verify the entries against the notice yourself.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="lang-ja">セルフメディケーション税制にも対応していますか？</span><span class="lang-en">Does the app support Japan's self-medication tax deduction?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">ドラッグストアのレシートにある対象品の印を教えると、対象の医薬品を行ごとに読み取って集計できます。Excelに書き出した明細は、明細書を作るときの下書きに使えます。対象品と利用条件は国税庁の案内でご確認ください。通常の医療費控除とセルフメディケーション税制は、いずれか一方を選んで申告します。</p>
+          <p class="lang-en">Teach the app the mark identifying eligible items on a drugstore receipt to read and total the medicines line by line. The exported Excel statement can be used to prepare the deduction form. Check eligibility and conditions with the NTA. You may choose one of the usual medical expense deduction and the self-medication tax deduction.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="lang-ja">取り込んだ後に紙の領収書を捨ててもいいですか？</span><span class="lang-en">May I discard the paper receipts after scanning?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">紙の領収書は残してください。医療費控除では医療費通知を添付した分を除き、確定申告期限等から5年が経過するまで領収書の提示や提出を求められる場合があります。セルフメディケーション税制でも、対象医薬品の領収書や一定の取組を証明する書類を同様に5年間保管してください。</p>
+          <p class="lang-en">Keep the paper receipts. For the medical expense deduction, the tax office may request receipts for up to five years after the filing deadline or equivalent date, except for expenses covered by an attached medical expense notice. For the self-medication deduction, keep receipts for eligible medicines and evidence of the required health-related activity for the same period.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="lang-ja">画像や読み取った文字はどこに保存されますか？</span><span class="lang-en">Where are the images and recognized text stored?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">画像、読み取った文字、様式、確認した値は端末の中に保存します。文字の読み取りにはAppleのVisionを使います。対応端末では、端末内のモデルが項目の推定や確認が必要な欄の読み直しを補助します。開発者のサーバーに送信することはありません。購入情報の確認や購入・復元にはインターネット接続が必要です。書き出したファイルは、利用者が共有先や保存先を選んだ場合にそこへ渡ります。</p>
+          <p class="lang-en">Images, recognized text, templates, and reviewed values are stored on-device. Text recognition uses Apple's Vision framework. On supported devices, an on-device model helps identify fields and reread fields that need review. They are never sent to a developer server. Checking purchase information, purchasing, and restoring require an internet connection. Exported files go to the destination you choose when sharing or saving.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="lang-ja">購入済みなのに読み取れません。</span><span class="lang-en">I have purchased the unlock but cannot scan.</span></summary>
+        <div class="answer">
+          <p class="lang-ja">購入したときと同じApple AccountでApp Storeにサインインし、アプリの設定にある「購入を復元」を押してください。</p>
+          <p class="lang-en">Sign in to the App Store with the same Apple Account you used to purchase the unlock, then tap Restore Purchases in the app's Settings.</p>
+        </div>
+      </details>
+    </div>
+
+    <h2><span class="lang-ja">確定申告に関するご注意</span><span class="lang-en">Tax filing information</span></h2>
+    <p class="lang-ja">アプリの集計は申告準備のための目安です。税務上の助言は行いません。税務上の判断や控除の適用可否は国税庁の案内をご確認いただくか、税務署・税理士にご相談ください。</p>
+    <p class="lang-en">The totals and estimates in the app help you prepare your tax return. The app provides no tax advice. For tax advice or eligibility questions, refer to the National Tax Agency guidance or consult a tax office or qualified tax professional.</p>
+    <ul class="feat">
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm"><span class="lang-ja">国税庁 No.1120 医療費控除</span><span class="lang-en">NTA No. 1120: Medical expense deduction (Japanese)</span></a></li>
+      <li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1129.htm"><span class="lang-ja">国税庁 No.1129 セルフメディケーション税制</span><span class="lang-en">NTA No. 1129: Self-medication tax deduction (Japanese)</span></a></li>
+    </ul>
+
+    <h2><span class="lang-ja">動作環境</span><span class="lang-en">Requirements</span></h2>
+    <div class="card">
+      <table class="meta">
+        <tr><th><span class="lang-ja">対応OS</span><span class="lang-en">OS</span></th><td>iOS / iPadOS 27.0+</td></tr>
+        <tr><th><span class="lang-ja">対応端末</span><span class="lang-en">Devices</span></th><td>iPhone / iPad</td></tr>
+        <tr><th><span class="lang-ja">言語</span><span class="lang-en">Language</span></th><td><span class="lang-ja">日本語</span><span class="lang-en">Japanese</span></td></tr>
+      </table>
+    </div>
+
+    <h2><span class="lang-ja">お問い合わせ</span><span class="lang-en">Contact</span></h2>
+    <div class="contact-box">
+      <p class="lang-ja">ご質問は次のメールアドレスへお送りください。</p>
+      <p class="lang-en">Please email us with any questions.</p>
+      <a class="mail" href="mailto:ykapp.dev0123@gmail.com?subject=%E4%BC%9D%E7%A5%A8%E9%9B%BB%E5%AD%90%E5%8C%96%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88">ykapp.dev0123@gmail.com</a>
+      <p class="note"><span class="lang-ja">端末とOSのバージョン、問題が起きた画面をお知らせください。領収書の画像、医療を受けた方のお名前、金額などの個人情報は送らないでください。</span><span class="lang-en">Please include your device, OS version, and the screen where the issue occurred. Please do not send receipt images, patient names, amounts, or other personal information.</span></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="links">
+      <a href="index.html"><span class="lang-ja">ホーム</span><span class="lang-en">Home</span></a>
+      <a href="privacy.html"><span class="lang-ja">プライバシーポリシー</span><span class="lang-en">Privacy Policy</span></a>
+    </div>
+    <p>© 2026</p>
+  </footer>
+</body>
+</html>
