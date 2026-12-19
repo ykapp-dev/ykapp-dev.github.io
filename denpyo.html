@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>伝票電子化 — サポート</title>
-  <meta name="description" content="医療費の領収書・レシート・伝票を読み取り、集計してExcelやCSVに書き出す伝票電子化のサポートページ。" />
+  <meta name="description" content="手書き・印刷の請求書、発注書などを読み取り、ExcelやCSVに書き出す伝票電子化のサポートページ。" />
   <link rel="stylesheet" href="assets/style.css" />
   <script src="assets/i18n.js"></script>
 </head>
@@ -26,13 +26,16 @@
       <img src="assets/icons/denpyo.png" alt="伝票電子化" />
       <div>
         <h1><span class="lang-ja">伝票電子化</span><span class="lang-en">Denpyo</span></h1>
-        <p class="sub"><span class="lang-ja">医療費の領収書・伝票を読み取り、集計</span><span class="lang-en">Scan and organize medical receipts and other documents</span></p>
+        <p class="sub"><span class="lang-ja">請求書・発注書を読み取りExcelへ</span><span class="lang-en">Scan invoices and purchase orders into Excel</span></p>
       </div>
     </div>
 
     <h2><span class="lang-ja">アプリについて</span><span class="lang-en">About</span></h2>
-    <p class="lang-ja">伝票電子化は、医療費の領収書やドラッグストアのレシートを読み取って年ごとに集計するiPhone・iPadアプリです。発注書や請求書などの伝票も、必要な項目をExcel（.xlsx）やCSVに書き出せます。</p>
-    <p class="lang-en">Denpyo is an iPhone and iPad app for reading medical receipts and drugstore receipts and organizing expenses by year. It also exports chosen fields from purchase orders, invoices, and other documents to Excel (.xlsx) or CSV.</p>
+    <p class="lang-ja">伝票電子化は、中小企業や個人事業主の請求書・発注書などの入力作業を減らすiPhone・iPadアプリです。手書きや印刷された書類をスキャンし、必要な項目や明細をExcel（.xlsx）やCSVに書き出せます。FAXで受け取った画像やPDFも取り込めます。取引先ごとに様式を保存して、次の書類の読み取りに再利用できます。</p>
+    <p class="lang-en">Denpyo is an iPhone and iPad app that helps small businesses and sole proprietors reduce manual data entry. Scan handwritten and printed invoices, purchase orders, and other documents, then export selected fields and line items to Excel (.xlsx) or CSV. Import images and PDFs received by fax, and save templates for each business partner to reuse when scanning later documents.</p>
+
+    <p class="lang-ja">個人の医療費の領収書やドラッグストアのレシートの読み取り、確定申告に使う医療費の集計と書き出しにも対応しています。</p>
+    <p class="lang-en">The app also supports reading personal medical and drugstore receipts, and organizing and exporting medical expenses for Japanese tax returns.</p>
 
     <h2><span class="lang-ja">使い方</span><span class="lang-en">Getting started</span></h2>
     <ol class="feat">
@@ -48,6 +51,20 @@
 
     <h2><span class="lang-ja">よくある質問</span><span class="lang-en">FAQ</span></h2>
     <div class="card faq">
+      <details>
+        <summary><span class="lang-ja">どんな業務書類を読み取れますか？</span><span class="lang-en">What business documents can I scan?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">請求書・発注書の様式を用意しています。日付、取引先名、伝票番号、合計金額や品名・数量・単価などの明細を読み取り、確認して書き出せます。読み取る項目を編集して、ほかの書類に合わせることもできます。</p>
+          <p class="lang-en">The app includes field presets for invoices and purchase orders. Read and review dates, business partner names, document numbers, totals, and line items such as product names, quantities, and unit prices before exporting. Edit the fields to suit other kinds of documents.</p>
+        </div>
+      </details>
+      <details>
+        <summary><span class="lang-ja">ExcelやCSVに書き出せますか？</span><span class="lang-en">Can I export to Excel or CSV?</span></summary>
+        <div class="answer">
+          <p class="lang-ja">確認済みの書類を書き出せます。Excelでは明細ごとに1行にする形式と、伝票と明細を別シートに分ける形式を選べます。CSVでの出力にも対応しています。</p>
+          <p class="lang-en">Export reviewed documents to Excel or CSV. Excel exports can use one row per line item or separate sheets for documents and line items.</p>
+        </div>
+      </details>
       <details>
         <summary><span class="lang-ja">医療費控除の申告に使えますか？</span><span class="lang-en">Can I use the app to prepare a medical expense deduction?</span></summary>
         <div class="answer">
@@ -71,7 +88,7 @@
         </div>
       </details>
       <details>
-        <summary><span class="lang-ja">取り込んだ後に紙の領収書を捨ててもいいですか？</span><span class="lang-en">May I discard the paper receipts after scanning?</span></summary>
+        <summary><span class="lang-ja">医療費の領収書は、取り込んだ後に捨ててもいいですか？</span><span class="lang-en">May I discard medical receipts after scanning?</span></summary>
         <div class="answer">
           <p class="lang-ja">紙の領収書は残してください。医療費控除では医療費通知を添付した分を除き、確定申告期限等から5年が経過するまで領収書の提示や提出を求められる場合があります。セルフメディケーション税制でも、対象医薬品の領収書や一定の取組を証明する書類を同様に5年間保管してください。</p>
           <p class="lang-en">Keep the paper receipts. For the medical expense deduction, the tax office may request receipts for up to five years after the filing deadline or equivalent date, except for expenses covered by an attached medical expense notice. For the self-medication deduction, keep receipts for eligible medicines and evidence of the required health-related activity for the same period.</p>
@@ -115,7 +132,7 @@
       <p class="lang-ja">ご質問は次のメールアドレスへお送りください。</p>
       <p class="lang-en">Please email us with any questions.</p>
       <a class="mail" href="mailto:ykapp.dev0123@gmail.com?subject=%E4%BC%9D%E7%A5%A8%E9%9B%BB%E5%AD%90%E5%8C%96%20%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88">ykapp.dev0123@gmail.com</a>
-      <p class="note"><span class="lang-ja">端末とOSのバージョン、問題が起きた画面をお知らせください。領収書の画像、医療を受けた方のお名前、金額などの個人情報は送らないでください。</span><span class="lang-en">Please include your device, OS version, and the screen where the issue occurred. Please do not send receipt images, patient names, amounts, or other personal information.</span></p>
+      <p class="note"><span class="lang-ja">端末とOSのバージョン、問題が起きた画面をお知らせください。請求書や領収書の画像、取引先名、金額、個人情報などの機密情報は送らないでください。</span><span class="lang-en">Please include your device, OS version, and the screen where the issue occurred. Please do not send confidential information such as invoice or receipt images, business partner names, amounts, or personal information.</span></p>
     </div>
   </main>
 
